@@ -8,7 +8,16 @@ router.get('/products', (req, res) => {
 router.post('/products', (req, res) => {
     res.json({msg: 'termékek post'})
 })
-router.get('/employees', (req, res) => {
+router.put('/products', (req, res) => {
+    res.json({msg: 'termékek put'})
+})
+router.patch('/products', (req, res) => {
+    res.json({msg: 'termékek patch'})
+})
+router.delete('/products', (req, res) => {
+    res.json({msg: 'termékek delete'})
+})
+router.delete('/employees', (req, res) => {
     res.send('itt lesznek a dolgozók')
 })
 
