@@ -1,24 +1,25 @@
-import  Router from "express";
-
-const router = Router();
+import Router from 'express'
+const router = Router()
 
 router.get('/products', (req, res) => {
-    res.json({msg: 'get termékek'})
+    res.json({ msg: 'termékek GET' })
 })
 router.post('/products', (req, res) => {
-    res.json({msg: 'termékek post'})
+    res.json({ msg: 'termékek POST' })
 })
 router.put('/products', (req, res) => {
-    res.json({msg: 'termékek put'})
+    res.json({ msg: 'termékek PUT' })
 })
 router.patch('/products', (req, res) => {
-    res.json({msg: 'termékek patch'})
+    res.json({ msg: 'termékek PATCH' })
 })
 router.delete('/products', (req, res) => {
-    res.json({msg: 'termékek delete'})
+    res.json({ msg: 'termékek DELETE' })
 })
-router.delete('/employees', (req, res) => {
+
+
+router.get('/employees', (req, res) => {
     res.send('itt lesznek a dolgozók')
 })
 
-export default router;
+export default router

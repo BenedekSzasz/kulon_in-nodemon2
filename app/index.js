@@ -1,11 +1,11 @@
-import express from "express";
-import routes from "./routes.js";
+import express from 'express'
+import router from './routes.js'
 
-const app = express();
-const PORT = 8000;
+const app = express()
+const PORT = 8000
 
-app.use('/', routes);
+app.use('/', router)
 
 app.listen(PORT, () => {
-    console.log(`Listen on: ${PORT}`);
+    console.log(`Listen on: ${PORT}`)
 })
