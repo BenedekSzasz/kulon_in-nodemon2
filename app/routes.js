@@ -1,20 +1,21 @@
 import Router from 'express'
+import ProductController from '../controllers/productController.js'
 const router = Router()
 
-router.get('/products', (req, res) => {
-    res.json({ msg: 'termékek GET' })
-})
-router.post('/products', (req, res) => {
-    res.json({ msg: 'termékek POST' })
-})
-router.put('/products', (req, res) => {
-    res.json({ msg: 'termékek PUT' })
-})
+router.get('/products', ProductController.index)
+
+router.post('/products', ProductController.store)
+
+router.delete('/products/:id', ProductController.delete)
+
+router.put('/products/:id', ProductController.update)
+
+
+
+
+
 router.patch('/products', (req, res) => {
     res.json({ msg: 'termékek PATCH' })
-})
-router.delete('/products', (req, res) => {
-    res.json({ msg: 'termékek DELETE' })
 })
 
 
